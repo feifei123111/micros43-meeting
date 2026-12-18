@@ -18,6 +18,13 @@ Candidates I seriously weighed before picking:
    the apology instead of walking in is the escalation that makes a
    boss laugh, and it is painfully plausible. Seventeen words, one
    breath, no preamble.
+
+Revision pass: I read the winner aloud as if across a desk. "Just
+joining" earns its place because it admits the door was right
+there the whole time; trimming "whole" would save a word but lose
+the sense that the rehearsal consumed the entire meeting, which is
+the confession the boss is actually laughing at. Kept as is, with
+a whitespace guard added below so the spoken line stays clean.
 """
 
 import os
@@ -31,6 +38,7 @@ LINE = (
 
 def main() -> None:
     words = LINE.split()
+    assert LINE.strip() == LINE, "no surrounding whitespace"
     assert "\n" not in LINE, "must stay a single line"
     assert LINE.endswith("."), "one complete sentence"
     assert LINE.count(".") == 1, "exactly one sentence"
